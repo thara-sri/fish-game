@@ -14,7 +14,7 @@
 
 1. **Clone the project from GitHub**:
     ```bash
-    git clone https://github.com/thara6509681141/thara-project
+    git clone [https://github.com/thara6509681141/thara-project](https://github.com/thara-sritharadol/fish-game.git)
     ```
 
 2. **Install Python** (if not already installed):
@@ -40,9 +40,6 @@
 ## Game Controls
 - Use the arrow keys to control the fish.
 - Eat all the food in the scene to advance.
-
-## License
-This project is open-source and available under the MIT License.
 
 ## Acknowledgements
 - **Three.js** for providing the tools to create 3D graphics in the browser.
