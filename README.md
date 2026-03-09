@@ -14,7 +14,7 @@
 
 1. **Clone the project from GitHub**:
     ```bash
-    git clone [https://github.com/thara6509681141/thara-project](https://github.com/thara-sritharadol/fish-game.git)
+    git clone https://github.com/thara-sritharadol/fish-game.git
     ```
 
 2. **Install Python** (if not already installed):
